@@ -1,0 +1,16 @@
+[package]
+name = "tekken6-rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "tekken6_rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+glam = "0.29"
+bytemuck = { version = "1.18", features = ["derive"] }
+
+[package.metadata.android]
+package = "com.example.tekken6rs"
+build_targets = ["aarch64-linux-android"]
